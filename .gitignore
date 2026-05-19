@@ -1,0 +1,13 @@
+# Git ignore file for portfolio project
+.DS_Store
+node_modules/
+*.log
+.env
+.env.local
+dist/
+build/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
